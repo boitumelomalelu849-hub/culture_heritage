@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+	<style>
+	.navbar{  
+	grid: solid;
+	grid-area: 20px;
+}
+.navbar ul{
+	list-style-type: none;
+	background-color:lightgrey ;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+.navbar a{
+	color: black;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;}
+.navbar a:hover{
+    background-color: #989467;
+    font-weight: bolder;
+}
+.navbar li{
+	float:left;
+	color: #57726f ;
+}
+	body {
+		font-family: sans-serif;
+		margin: 60px 60px 60px 60px;
+		background-color: #728b8d;
+	}	
+		.gallery{
+	 
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(200px 1fr));  
+ gap: 10px;
+}
+.card{
+	border: 2px solid darkblue;
+	border-radius: 5px;
+	overflow: hidden;
+	transition: transform  0.3s, box-shadow 0.3s;
+
+}
+.card:hover{
+	transform: translateX(5px);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+.card img {
+	width:60%;
+	height:200px;
+	object-fit: cover;
+	transition: opacity 0.2s;
+}
+.card:hover img {
+	opacity:0.9;
+}
+.card .info {
+	padding:10px;
+}
+.card .info h4 {
+	margin: 0 0 8px 0;
+	font-size:1.1em;
+}
+.card .info p {
+	margin: 0 0 8px 0;
+	font-size:0.9em;
+	
+}
+.card .info a {
+	color: #578574;
+	text-decoration: none;
+	font-size: 0.85em;
+
+}
+.card .info a:hover {
+	text-decoration: underline;
+}
+
+	</style>	
+</head>
+<body class="body">
+	<nav class="navbar">
+		<ul>
+			<li><a href="index.html">Home</a></li>
+			<li><a href="Traditional Clothing.html"> Traditional Clothing</a></li>
+			<li><a href="Music and Dance.html"> Music and Dance</a></li>
+			<li><a href="Crafts and Arts.html"> Crafts and Arts</a></li>
+			<li><a href="Contact and Feedback.html"> Contact and Feedback</a></li>
+		</ul>
+	</nav>
+	
+		
+		<div class="gallery">
+
+			<div class="card">
+				<img src="images\MOKKOROTLO.jpg" id="masked">
+				<div class="info">
+				<h4>Mokorotlo</h4>
+				<p>Mokorotlo is an iconic straw hat that symbolises identity, heritage, and unity and is traditionaly worn by men. Its shape was inspired by Mount Qiloane</p>
+            </div>
+			</div>
+			
+			<div class="card">
+				<img src="images\THETHANA.jpg" id="masked">
+				<div class="info">
+				<h4>Thethana</h4>
+				<p>Thethana is a traditional piece of clothing that is worn by young girls.
+				</p>
+			</div>
+		</div>
+
+			<div class="card">
+				<img src="images\SESHOESHOE.webp" id="masked ">
+				<div class="info">
+				<h4>Seshoeshoe</h4> 
+				<p>Seshoeshoe is a more modern traditional clothing that is worn by Sotho women.</p>
+				</div></div>
+
+
+
+        <div class="card">
+        	<a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/">
+        	<img src="images/hello.jfif" alt="image" class="hover-effect"><br>Basotho hats and blankets adorned with intricate design.</a></div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\xi.jpg"alt="image" class="hover-effect"><br>Basotho blanckets with striking geometric patterns</a> </div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\www.jfif"alt="image" class="hover-effect"><br> Beautifully crafted Basotho hats unique designs.</a></div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello8.jfif"alt="image" class="hover-effect"><br>Intricately patterned blanckets reflecting Lesotho's heritage.</a> </div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello15.jfif"alt="image" class="hover-effect"><br>Traditional attire that tells a story of Lesotho's history. </a> </div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello11.jfif"alt="image" class="hover-effect"><br>The blancket is preminant in Lesotho. </a></div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello2.jfif"alt="image" class="hover-effect"><br>The structure of how Basotho looked like days before.</a> </div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello16.jfif"alt="image" class="hover-effect"><br> A boy and a girl represent themselves in culture.</a>  </div>
+
+		<div class="card"><a href="https://lesotho.co.ls/2024/06/popular-lesotho-traditional-attire/"><img src="images\hello4.jfif"alt="image" class="hover-effect"><br> The girls  reprisents themselves in culture.</a></div>
+		</div>
+
+	
+
+</body>
+</html>

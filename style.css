@@ -1,0 +1,149 @@
+.navbar{  
+	grid: solid;
+	grid-area: 20px;
+}
+.navbar ul{
+	list-style-type: none;
+	background-color:lightgrey ;
+	padding: 0px;
+	margin: 0px;
+	overflow: hidden;
+}
+.navbar a{
+	color: black;
+	text-decoration: none;
+	padding: 15px;
+	display: block;
+	text-align: center;}
+.navbar a:hover{
+    background-color: #989467;
+    font-weight: bolder;
+}
+.navbar li{
+	float:left;
+	color: #57726f ;
+}
+.body{
+	background-color: #728b8d;
+	margin-left: 100px;
+	margin-right: 100px;
+	text-align: center;
+	font-family: arial, sans-serif;
+}
+.grid-container{
+	display: grid;
+	grid-template: auto auto auto; /*3columns*/
+	gap: 5px;
+	background-color: ;
+	padding: 15px;
+	border-radius: 10px;
+}	
+.grid-item{
+	background-color: #877a78;
+	padding: 15px;
+	grid-template: auto auto auto;/*3 columns*/
+	grid-gap: 10px;
+	text-align: center;
+}	
+.form{
+	border-radius: 20px;
+	width: 500px;
+	margin: 5px;
+}
+input[type="text"]
+input[type="names"]
+input[type="email address"]
+input[type="feedback"]
+input[="submit"]{
+	width: 100%;
+	padding:10px;
+	margin-bottom: 20px; /*spacing between fields*/
+	box-sizing: border-box;
+#masked{
+   -webkit-mask-image: linear-gradient(to bottom, transparent 5%, black 75%);
+    mask-image: linear-gradient(to bottom, transparent 5%, black 75%); 
+}
+
+img{
+	width: 400px;
+	height: 350px;
+	border-radius: 20px;
+}
+
+li a:hover {
+  background-color: #555555;
+  color: white;
+}
+
+#name{
+	padding: 5px;
+	border: 2px solid #327876;
+	border-radius:9px ;
+	width: 300px;
+	
+
+
+
+}
+
+
+#message{
+	padding: 5px;
+	border: 2px solid #327876;
+	border-radius:9px ;
+	width: 300px;
+	
+}
+#name:hover{
+	border-color: #64549849;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+}
+
+#message:hover{
+	border-color: #64549849;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+}
+
+#email:hover{
+	border-color: #64549849;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+}
+#name:focus{
+	outline: none;
+	border-color: yellow;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 1.0);
+}
+
+#message:focus{
+	outline: none;
+	border-color: yellow;
+}
+
+.background-image{
+	background-image: url(lesotho.webp);
+	height: 150vh;
+	width: 100vw ;
+	background-size: cover;
+
+}
+
+*{
+	box-sizing: border-box;
+	margin: 3PX;
+	padding: 4PX;
+}
+.container{
+	 
+ display: grid;
+ grid-template-columns: repeat(4, 1fr);  
+  grid-template-rows:400px 400px 400px 400px 400px 400px 400px 400px 400px 400px  400px;  
+  row-gap: 20px;
+ text-align: center;
+border-radius: 20px;
+background-color: #cd70ee;
+column-gap: 20px;
+}
+.img{
+	width: 400px;
+	height: 300px;
+}
